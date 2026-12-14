@@ -6,7 +6,7 @@ set -eux -o pipefail
 # Provide signing keys in the directory $SECRET if you want to sign metadatas. Not mandatory.
 if test -d "${SECRET:-/notexisting}"
 then
-  export JENKINS_SIGNER="-key \"$SECRET/update-center.key\" -certificate \"$SECRET/update-center.cert\" -root-certificate \"$SECRET/jenkins-update-center-root-ca.crt\""
+  export JENKINS_SIGNER="-key \"$SECRET/update-center.key\" -certificate \"$SECRET/update-center.cert\" -root-certificate \"$SECRET/jenkins-update-center-root-ca.2.crt\""
 fi
 
 for f in [a-z]*.groovy
